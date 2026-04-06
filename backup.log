@@ -1,0 +1,8 @@
+=== Iniciando proceso de respaldo: lun.,  6 de abr. de 2026 12:44:56 a. m. ===
+Comprimiendo el directorio /c/dev/Universidad/DevOps/Actividad-2-DevOps...
+tar: Removing leading `/' from member names
+Compresión exitosa: backup_2026-04-06_00-44-56.tar.gz
+Subiendo a S3 (mi-bucket-devops-actividad-2)...
+Completed 13.9 KiB/13.9 KiB (21.3 KiB/s) with 1 file(s) remainingupload: .\backup_2026-04-06_00-44-56.tar.gz to s3://mi-bucket-devops-actividad-2/backup_2026-04-06_00-44-56.tar.gz
+Respaldo subido exitosamente a s3://mi-bucket-devops-actividad-2/
+=== Proceso finalizado exitosamente ===
